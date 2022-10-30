@@ -1,1 +1,1 @@
-side bar
+This wiki page is just test page. Never mind if there are any unknown and misunderstandable things.
